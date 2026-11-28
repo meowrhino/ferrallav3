@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ferralla</title>
+<meta name="description" content="Taller de reparació comunitari: agenda de sessions, manuals de reparació i biblioteca d'eines.">
+<meta name="theme-color" content="#5f8f72">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600&display=swap">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<h1 class="sr-only">Ferralla, taller de reparació comunitari</h1>
+
+<main class="cols">
+
+  <!-- ESQUERRA · el taller -->
+  <section class="col c-maquina" id="taller" style="--i:0" aria-labelledby="t-taller">
+    <button class="col-toggle" type="button" aria-expanded="true">El taller</button>
+    <div class="col-in">
+      <h2 class="col-title" id="t-taller">El taller</h2>
+
+      <div class="bloc reveal">
+        <p class="h">Nosaltres</p>
+        <div class="txt">
+          <p>Ferralla és un taller de reparació comunitari al Raval. Obrim els bancs, les eines i el que sabem perquè arreglis <b>les teves coses amb les teves mans</b>.</p>
+          <p>No som un servei tècnic: la feina no es cobra, els recanvis van a preu de cost i ningú marxa sense saber què s'ha fet.</p>
+        </div>
+      </div>
+
+      <div class="bloc reveal">
+        <p class="h">Horari</p>
+        <p class="live"></p>
+        <p class="bloc-row" data-dia="4"><span>Dijous</span><span>17–21 · banc obert</span></p>
+        <p class="bloc-row" data-dia="5"><span>Divendres</span><span>17–21 · banc obert</span></p>
+        <p class="bloc-row" data-dia="6"><span>Dissabte</span><span>10–14 · sessions</span></p>
+      </div>
+
+      <div class="bloc reveal">
+        <p class="h">On som</p>
+        <div class="txt"><p>El Raval, Barcelona</p></div>
+      </div>
+
+      <div class="bloc reveal">
+        <p class="h">Préstec d'eines</p>
+        <div class="txt">
+          <p>Trepants, serres, sergents, multímetres… Ara n'hi ha <b id="eines-n">—</b> disponibles. Les sòcies se les poden endur una setmana; la resta, al banc obert.</p>
+        </div>
+      </div>
+
+      <div class="bloc reveal">
+        <p class="h">Sòcies</p>
+        <div class="txt"><p>5 € al mes. Meitat de preu a les sessions, préstec d'eines a casa i un vot a l'assemblea de cada trimestre.</p></div>
+      </div>
+
+      <div class="bloc reveal">
+        <p class="h">Contacte</p>
+        <button class="btn-text" type="button" data-copy="hola@ferralla.cat">hola@ferralla.cat</button>
+      </div>
+
+      <form class="form reveal" id="subscriu">
+        <p class="h">Subscriu-te</p>
+        <p class="txt">Un correu al mes amb les sessions que vénen.</p>
+        <label for="f-nom">Nom<input id="f-nom" type="text" autocomplete="name" required></label>
+        <label for="f-correu">Correu electrònic<input id="f-correu" type="email" autocomplete="email" required></label>
+        <label class="check" for="f-ok"><input id="f-ok" type="checkbox" required> Accepto que Ferralla em faci servir el correu només per enviar el butlletí.</label>
+        <button class="btn-text" type="submit">Envia</button>
+        <p class="form-msg" role="status"></p>
+      </form>
+
+      <p class="txt reveal" style="font-size:var(--t-small)">Projecte d'estudi: el taller, les sessions i el correu són inventats.</p>
+    </div>
+  </section>
+
+  <!-- CENTRE · agenda -->
+  <section class="col col--agenda c-coure" id="agenda" style="--i:1" aria-label="Agenda">
+    <button class="col-toggle" type="button" aria-expanded="true">Agenda</button>
+    <div class="col-in" id="agenda-in"></div>
+  </section>
+
+  <!-- DRETA · manuals -->
+  <section class="col c-kraft" id="manuals" style="--i:2" aria-labelledby="t-manuals">
+    <button class="col-toggle" type="button" aria-expanded="true">Manuals</button>
+    <div class="col-in">
+      <h2 class="col-title" id="t-manuals">Manuals de reparació</h2>
+      <ul class="llista reveal" id="manuals-llista"></ul>
+    </div>
+  </section>
+
+</main>
+
+<a class="logo" href="./" aria-label="Ferralla, inici">Ferralla</a>
+
+<div class="backdrop" aria-hidden="true"></div>
+<aside class="modal modal--sessio" id="modal-sessio" role="dialog" aria-modal="true"></aside>
+<aside class="modal modal--manual" id="modal-manual" role="dialog" aria-modal="true"></aside>
+<div class="toast" role="status"></div>
+
+<script src="data/ferralla.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
