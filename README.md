@@ -20,7 +20,7 @@ HTML, CSS i JS vanilla en una sola pàgina. Sense llibreries ni pas de build.
 | WordPress + WooCommerce + Tickera + React (bundle de ~360 KB) | `assets/js/main.js`, ~300 línies |
 | Columnes Nosaltres · Agenda · Lectures | Taller · Agenda · Manuals |
 | `/agenda/slug` amb `pushState` | `?sessio=…` i `?manual=…`, perquè GitHub Pages no té reescriptures |
-| Favorit (comercial) | Schibsted Grotesk |
+| Favorit (comercial) | Instrument Sans |
 
 ## L'adreça és l'estat
 

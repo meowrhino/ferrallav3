@@ -22,7 +22,7 @@
   --negre:   #111111;
   --blanc:   #ffffff;
 
-  --f: "Schibsted Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --f: "Instrument Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --t-row: clamp(15px, 1.45vw, 28px);
   --t-text: clamp(15px, 1.2vw, 23px);
   --t-small: clamp(12px, .85vw, 15px);
